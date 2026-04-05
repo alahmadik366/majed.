@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> ZAN Bliss</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="logo">ZAN <span>Bliss</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html" class="active">غرف نوم </a>
+        <a href="menu.html">ديكورات معلقه</a>
+        <a href="gallery.html">اثاث</a>
+        <a href="contact.html" class="btn">اتصل بنا</a>
+        
+        <button id="themeToggle" class="btn" aria-label="تبديل الوضع">🌓</button>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="فتح/إغلاق القائمة">☰</button>
+    </div>
+    
+  </header>
+  <a class="btn btn-primary" href="index.html"> الرئيسية</a>
+          <a class="btn btn-primary" href="menu.html">  ديكورات معلقه</a>
+          <a class="btn btn-primary" href="gallery.html"> اثاث </a>
+          <a href="contact.html" class="btn">اتصل بنا</a>
+  <main class="section">
+    <div class="container grid two">
+      <div class="reveal">
+       <!---<h1>قصتنا</h1>
+        <p>بدأنا كمحبي قهوة يبحثون عن الكمال في كل فنجان. اليوم نقدّم تجربة تجمع بين الحبوب الطازجة والتحضير الدقيق.</p>
+        <p>نؤمن بالمصدر العادل والاستدامة، ونعمل مع محامص محليّة لنضمن نكهة أصيلة.</p>
+      </div>-->
+      <div class="grid cards-3 gallery">
+        <img src="1763486998918.jpg" alt="حبوب قهوة" class="gallery-item reveal" />
+        <img src="1763487032444.jpg" alt="حبوب قهوة" class="gallery-item reveal"  />
+        <img src="1763487048155.jpg" alt="حبوب قهوة" class="rounded" />
+        <img src="1763487081760.jpg" alt="حبوب قهوة" class="rounded" />
+        <img src="1763487091268.jpg" alt="حبوب قهوة" class="rounded" />
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> ZAN Bliss</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

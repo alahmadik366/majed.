@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>اتصل بنا | ZAN Bliss</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="logo">ZAN <span>Bliss</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">غرف نوم </a>
+        <a href="menu.html">ديكورات معلقه</a>
+        <a href="gallery.html">اثاث</a>
+        <a href="contact.html" class="active btn">اتصل بنا</a>
+        <button id="themeToggle" class="btn" aria-label="تبديل الوضع">🌓</button>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="فتح/إغلاق القائمة">☰</button>
+    </div>
+  </header>
+ <a class="btn btn-primary" href="index.html"> الرئيسية</a>
+          <a class="btn btn-primary" href="menu.html">  ديكورات معلقه</a>
+          <a class="btn btn-primary" href="gallery.html"> اثاث </a>
+          
+  <main class="section">
+    <div class="container grid two">
+      <div class="reveal">
+        <h1>يسعدنا تواصلك</h1>
+        <p>املأ النموذج وسنعود إليك في أقرب وقت.</p>
+        <form id="contactForm" class="form">
+          <div class="form-group">
+            <label for="name">الاسم</label>
+            <input type="text" id="name" required placeholder="اسمك الكامل" />
+            <small class="error" id="errName"></small>
+          </div>
+          <div class="form-group">
+            <label for="email">البريد الإلكتروني</label>
+            <input type="email" id="email" required placeholder="example@mail.com" />
+            <small class="error" id="errEmail"></small>
+          </div>
+          <div class="form-group">
+            <label for="message">رسالتك</label>
+            <textarea id="message" rows="5" required placeholder="اكتب رسالتك..."></textarea>
+            <small class="error" id="errMsg"></small>
+          </div>
+          <button type="submit" class="btn btn-primary">إرسال</button>
+          <p class="success" id="successMsg" hidden>تم استلام رسالتك بنجاح ✅</p>
+        </form>
+      </div>
+      <div class="reveal">
+        <h2>الموقع</h2>
+        <p> بيت بوس _ بجانب مبنى المحافظه </p>
+        <h2>ساعات العمل</h2>
+        <ul>
+          <li>السبت - الخميس: 8ص - 11م</li>
+          <li>الجمعة: 4م - 11م</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> ZAN Bliss</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

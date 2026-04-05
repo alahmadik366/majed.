@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المعرض | Coffee Bliss</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="logo">ZAN <span>Bliss</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html"> غرف نوم</a>
+        <a href="menu.html">ديكورات معلقه</a>
+        <a href="gallery.html" class="active">اثاث</a>
+        <a href="contact.html" class="btn">اتصل بنا</a>
+        <button id="themeToggle" class="btn" aria-label="تبديل الوضع">🌓</button>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="فتح/إغلاق القائمة">☰</button>
+    </div>
+  </header>
+  
+  <a class="btn btn-primary" href="index.html"> الرئيسية</a>
+          <a class="btn btn-primary" href="about.html"> غرف نوم</a>
+          <a class="btn btn-primary" href="menu.html"> ديكورات معلقه </a>
+          <a href="contact.html" class="btn">اتصل بنا</a>
+  <main class="section">
+    <div class="container">
+      <h1></h1>
+      <div class="grid cards-3 gallery">
+        <img src="1763487311742.jpg" alt="الداخل" class="gallery-item reveal" />
+        <img src="1763487322161.jpg" alt="لاتيه" class="gallery-item reveal" />
+        <img src="1763487355934.jpg" alt="حبوب" class="gallery-item reveal" />
+        <img src="1763487376998.jpg" alt="إسبرسو" class="gallery-item reveal" />
+        <!--
+        <img src="assets/img/coldbrew.jpg" alt="كولد برو" class="gallery-item reveal" />
+        <img src="assets/img/hero.jpg" alt="قهوة" class="gallery-item reveal" />-->
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+      <button class="lightbox-close" id="lightboxClose" aria-label="إغلاق">×</button>
+      <img id="lightboxImg" alt="صورة مكبرة" />
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> ZAN Bliss</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
